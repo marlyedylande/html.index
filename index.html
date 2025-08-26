@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button class="clique aqui">botao</button>
+    <style>
+        button{
+            background-color: orange;
+            transition: background-color 0.2 ease;
+            width: 200px;
+            height: 200px;
+            animation: mover 2s infinite alternate;
+        
+        }
+
+        button:hover{
+            background-color: greenyellow;
+            
+        } 
+        @keyframes mover{
+            from {transform: translateX(0);}
+            to{tramsform: translateX(500);} 
+        }
+        
+            
+        
+        
+    </style>
+    
+</body>
+</html>
